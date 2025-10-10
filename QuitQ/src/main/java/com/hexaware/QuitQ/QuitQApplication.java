@@ -9,5 +9,4 @@ public class QuitQApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(QuitQApplication.class, args);
 	}
-
 }
