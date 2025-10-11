@@ -104,9 +104,9 @@ label {
   background-image: url('https://img.icons8.com/ios-filled/50/0f243e/user.png'); /* Username icon (same as Full Name for now) */
 }
 
-.form-group:nth-child(3)::before {
-  background-image: url('https://img.icons8.com/ios-filled/50/0f243e/email.png'); /* Email icon */
-}
+/* .form-group:nth-child(3)::before {
+  background-image: url('https://img.icons8.com/ios-filled/50/0f243e/email.png');
+} */
 
 .form-group:nth-child(4)::before {
   background-image: url('https://img.icons8.com/ios-filled/50/0f243e/phone.png'); /* Contact number icon (for RegisterPage) */
