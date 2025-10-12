@@ -1,22 +1,30 @@
 package com.assignment.QuitQ.serviceimpl;
 
-import com.assignment.QuitQ.dto.OrderDTO;
-import com.assignment.QuitQ.dto.OrderItemDTO;
-import com.assignment.QuitQ.dto.PaymentDTO;
-import com.assignment.QuitQ.dto.ShippingAddressDTO;
-import com.assignment.QuitQ.entities.*;
-import com.assignment.QuitQ.repository.*;
-import com.hexaware.QuitQ.dto.*;
-import com.hexaware.QuitQ.entities.*;
-import com.hexaware.QuitQ.repository.*;
-import com.assignment.QuitQ.service.OrderService;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Optional;
+import java.util.stream.Collectors;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
-import java.util.*;
-import java.util.stream.Collectors;
+import com.assignment.QuitQ.dto.OrderDTO;
+import com.assignment.QuitQ.dto.OrderItemDTO;
+import com.assignment.QuitQ.dto.PaymentDTO;
+import com.assignment.QuitQ.dto.ShippingAddressDTO;
+import com.assignment.QuitQ.entities.Order;
+import com.assignment.QuitQ.entities.OrderItem;
+import com.assignment.QuitQ.entities.Payment;
+import com.assignment.QuitQ.entities.Product;
+import com.assignment.QuitQ.entities.ShippingAddress;
+import com.assignment.QuitQ.repository.OrderItemRepository;
+import com.assignment.QuitQ.repository.OrderRepository;
+import com.assignment.QuitQ.repository.PaymentRepository;
+import com.assignment.QuitQ.repository.ProductRepository;
+import com.assignment.QuitQ.repository.ShippingAddressRepository;
+import com.assignment.QuitQ.repository.UserRepository;
+import com.assignment.QuitQ.service.OrderService;
 
 @Service
 public class OrderServiceImpl implements OrderService {

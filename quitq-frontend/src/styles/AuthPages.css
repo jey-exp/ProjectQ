@@ -79,7 +79,7 @@ input::placeholder {
 
 /* Hide the label since we're using placeholders */
 label {
-  display: none;
+  display: block;
 }
 
 /* Icon styling (left side) */
@@ -95,27 +95,6 @@ label {
   background-repeat: no-repeat;
 }
 
-/* Specific icons for each input field */
-.form-group:nth-child(1)::before {
-  background-image: url('https://img.icons8.com/ios-filled/50/0f243e/user.png'); /* Full Name icon */
-}
-
-.form-group:nth-child(2)::before {
-  background-image: url('https://img.icons8.com/ios-filled/50/0f243e/user.png'); /* Username icon (same as Full Name for now) */
-}
-
-/* .form-group:nth-child(3)::before {
-  background-image: url('https://img.icons8.com/ios-filled/50/0f243e/email.png');
-} */
-
-.form-group:nth-child(4)::before {
-  background-image: url('https://img.icons8.com/ios-filled/50/0f243e/phone.png'); /* Contact number icon (for RegisterPage) */
-}
-
-.form-group:nth-child(5)::before,
-.form-group:nth-child(2)::before { /* Adjust for LoginPage password field */
-  background-image: url('https://img.icons8.com/ios-filled/50/0f243e/lock.png'); /* Password icon */
-}
 
 /* Checkmark styling (right side) */
 .form-group::after {
