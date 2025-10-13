@@ -1,4 +1,4 @@
-import React, { useState, useRef } from "react";
+import React, { useState, useRef, useContext } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { Navbar, Nav, FormControl, NavDropdown, Container, Card, Button, Row, Col } from "react-bootstrap";
 import { FaUser, FaSearch, FaShoppingCart, FaBars, FaBolt, FaTag, FaTruck } from "react-icons/fa"; // Added icons for banners
@@ -9,11 +9,13 @@ import ac from '../assets/images/ac.jpg';
 import cyc from '../assets/images/cyc.jpg';
 import cup from '../assets/images/cup.jpg';
 import toy from '../assets/images/toy.jpg';
+import AuthContext from "../context/AuthProvider";
 
 const LandingPage = () => {
   const [isLoginDropdownOpen, setIsLoginDropdownOpen] = useState(false);
   const [selectedCategory, setSelectedCategory] = useState(null);
   const [searchQuery, setSearchQuery] = useState("");
+  const { auth } = useContext(AuthContext);
   const navigate = useNavigate();
   const productsRef = useRef();
 
@@ -39,6 +41,14 @@ const LandingPage = () => {
     setSelectedCategory(null);
     if (e.target.value) productsRef.current.scrollIntoView({ behavior: "smooth" });
   };
+
+  const handleGetStartdBtnClick =()=>{
+    if(auth?.accessToken){
+      navigate('/products');
+    }else{
+      navigate('/login');
+    }
+  }
 
   const filteredProducts = () => {
     const productList = Object.values(products);
@@ -152,7 +162,7 @@ const LandingPage = () => {
           <Button 
             variant="primary" 
             className="cta-button-modern mt-2" 
-            onClick={() => navigate("/register")}
+            onClick={handleGetStartdBtnClick}
           >
             Get Started Now
           </Button>

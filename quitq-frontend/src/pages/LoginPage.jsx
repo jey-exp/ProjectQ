@@ -54,10 +54,10 @@ const LoginPage = () => {
 
       <form onSubmit={LoginUser}>
         <div className="form-group">
-          <label>Full Name</label>
+          <label>UserName</label>
           <input
             type="text"
-            placeholder="Enter your Name"
+            placeholder="Enter your username"
             value={name}
             onChange={handleNameChange}
             required
